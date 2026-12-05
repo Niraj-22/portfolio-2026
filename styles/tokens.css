@@ -1,20 +1,28 @@
 :root {
-  color-scheme: dark;
-  --ink: #080c12;
-  --ink-raised: #0d1420;
-  --ink-card: #121b29;
-  --ink-soft: #1b2939;
-  --paper: #eff3fb;
-  --paper-muted: #a1aec2;
-  --paper-dim: #718099;
-  --line: rgba(189, 207, 235, 0.12);
-  --line-strong: rgba(189, 207, 235, 0.23);
-  --blue: #8eb8ff;
-  --blue-dim: rgba(110, 163, 250, 0.14);
+  color-scheme: light;
+  /* Surfaces (names kept from the dark build so components keep working) */
+  --ink: #f6f4ef;          /* page background */
+  --ink-raised: #ffffff;   /* raised bands + cards */
+  --ink-card: #ffffff;
+  --ink-soft: #ece9e1;
+  --surface: #ffffff;
+  --art-bg: #e9edf8;       /* project illustration panels */
+  /* Text (all AA on --ink and --surface) */
+  --paper: #11151c;
+  --paper-muted: #3f4857;
+  --paper-dim: #566073;
+  /* Accent */
+  --blue: #2457e6;
+  --blue-soft: #8eb8ff;    /* accent for use on dark blocks */
+  --on-accent: #ffffff;
+  --blue-dim: rgba(36, 87, 230, 0.1);
+  --line: rgba(17, 21, 28, 0.12);
+  --line-strong: rgba(17, 21, 28, 0.26);
+  --shadow: 0 1px 2px rgba(17, 21, 28, .05), 0 18px 40px -22px rgba(17, 21, 28, .28);
   --font-display: "Space Grotesk", "Segoe UI", sans-serif;
   --font-body: "IBM Plex Sans", "Segoe UI", sans-serif;
   --font-mono: "DM Mono", "SFMono-Regular", Consolas, monospace;
-  --shell: 1240px;
+  --shell: 1320px;
   --gutter: clamp(22px, 5vw, 76px);
   --section-space: clamp(92px, 12vw, 164px);
   --ease: cubic-bezier(0.2, 0.7, 0.25, 1);
