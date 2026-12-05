@@ -1,0 +1,47 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { overflow-x: clip; scroll-behavior: smooth; scroll-padding-top: 84px; }
+body {
+  margin: 0;
+  overflow-x: clip;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection { color: var(--ink); background: var(--blue); }
+a { color: inherit; text-decoration: none; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { font: inherit; }
+img, svg { display: block; max-width: 100%; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 5px; }
+.section-shell { width: min(100% - var(--gutter) * 2, var(--shell)); margin-inline: auto; }
+.section-space { padding-block: var(--section-space); }
+.skip-link {
+  position: fixed; z-index: 20; top: 10px; left: 10px;
+  padding: 10px 14px; transform: translateY(-160%);
+  background: var(--blue); color: var(--ink); font-weight: 700;
+}
+.skip-link:focus { transform: translateY(0); }
+.eyebrow, .project-index, .visual-topline, .visual-footer, .signal-stat > span,
+.experience-date, .toolbox-number, .contact-topline, .footnote-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: .08em;
+  line-height: 1.5;
+}
+.eyebrow { color: var(--paper-muted); }
+.eyebrow-divider { color: var(--blue); padding-inline: 8px; }
+.scroll-progress {
+  position: fixed; z-index: 15; inset: 0 auto auto 0;
+  width: 100%; height: 2px; transform: scaleX(0); transform-origin: left;
+  background: var(--blue); pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

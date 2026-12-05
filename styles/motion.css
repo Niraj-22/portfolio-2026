@@ -1,0 +1,12 @@
+@media (hover: hover) {
+  .project-art { transition: border-color .2s ease; }
+  .project:hover .project-art { border-color: var(--blue); }
+}
+
+@media print {
+  :root { color-scheme: light; }
+  body { background: #fff; color: #111; }
+  .site-header, .hero-visual, .scroll-progress, .hero-scroll, .contact-button { display: none; }
+  .hero, .project, .toolbox-section { min-height: 0; }
+  .project-art { min-height: 250px; }
+}

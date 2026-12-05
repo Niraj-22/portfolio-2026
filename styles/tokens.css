@@ -1,0 +1,21 @@
+:root {
+  color-scheme: dark;
+  --ink: #080c12;
+  --ink-raised: #0d1420;
+  --ink-card: #121b29;
+  --ink-soft: #1b2939;
+  --paper: #eff3fb;
+  --paper-muted: #a1aec2;
+  --paper-dim: #718099;
+  --line: rgba(189, 207, 235, 0.12);
+  --line-strong: rgba(189, 207, 235, 0.23);
+  --blue: #8eb8ff;
+  --blue-dim: rgba(110, 163, 250, 0.14);
+  --font-display: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", sans-serif;
+  --font-mono: "DM Mono", "SFMono-Regular", Consolas, monospace;
+  --shell: 1240px;
+  --gutter: clamp(22px, 5vw, 76px);
+  --section-space: clamp(92px, 12vw, 164px);
+  --ease: cubic-bezier(0.2, 0.7, 0.25, 1);
+}
